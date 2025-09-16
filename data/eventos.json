@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Misa Patronal",
+    "descripcion": "Celebración en honor a San Juan Bautista.",
+    "fecha": "2025-10-24",
+    "imagen": "imag/Misa.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Retiro Espiritual",
+    "descripcion": "Jornada de reflexión para jóvenes y adultos.",
+    "fecha": "2025-11-12",
+    "imagen": "imag/retiro.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Cáritas",
+    "descripcion": "Campaña solidaria de ayuda social.",
+    "fecha": "2025-09-30",
+    "imagen": "imag/caritas.png"
+  }
+]

@@ -1,0 +1,61 @@
+:root{
+  --primary:#0d6efd;
+  --dark:#0b1323;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+header.carousel .carousel-item{
+  position:relative;
+}
+header.carousel .carousel-item > img{
+  object-fit:cover;
+}
+
+#btnTop{
+  position:fixed;bottom:24px;right:24px;z-index:1050;
+  opacity:0;visibility:hidden;transform:translateY(8px);
+  transition: all .25s ease;
+}
+#btnTop.show{opacity:1;visibility:visible;transform:none}
+
+.card img{
+  width:100%;height:220px;object-fit:cover;
+}
+
+.honeypot{
+  position:absolute !important;
+  left:-9999px !important;
+  width:1px;height:1px;overflow:hidden;
+}
+
+footer a{opacity:.9}
+footer a:hover{opacity:1}
+
+.form-status{
+  min-height:1.25rem;
+}
+
+.badge-date{
+  font-size:.8rem;
+}
+
+/* === Integración de estilos del usuario (prioridad alta) === */
+body { scroll-behavior: smooth; }
+
+/* Hero carrusel */
+.carousel-item {
+  background: #000;
+  color: white;
+  text-align: center;
+}
+
+/* Botón ir arriba (ajustes solicitados) */
+#btnTop {
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50%;
+}
+/* Mantener animaciones/visibilidad del proyecto mejorado */

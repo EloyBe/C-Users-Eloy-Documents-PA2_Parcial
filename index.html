@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parroquia San Juan Bautista - Challabamba</title>
+
+  <!-- Favicon sencillo -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2214%22>⛪</text></svg>">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS Animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="./assets/styles.css" />
+
+  <!-- Vue 3 (CDN) -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <i class="bi bi-church" aria-hidden="true"></i> San Juan Bautista
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+            <li class="nav-item"><a class="nav-link" href="#actividades">Actividades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#horarios">Horarios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero con carrusel -->
+    <header id="inicio" class="carousel slide" data-bs-ride="carousel" aria-label="Destacados">
+      <div class="carousel-inner">
+        <div class="carousel-item active vh-100 d-flex align-items-center justify-content-center bg-dark text-white text-center">
+          <div data-aos="fade-up">
+            <h1 class="display-4">Bienvenidos a la Parroquia</h1>
+            <p class="lead">San Juan Bautista - Challabamba</p>
+          </div>
+        </div>
+        <div class="carousel-item vh-100">
+          <img src="imag/virgen.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Imagen de la Virgen" loading="lazy">
+        </div>
+        <div class="carousel-item vh-100">
+          <img src="imag/invitacion.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Invitación parroquial" loading="lazy">
+        </div>
+        <div class="carousel-item vh-100">
+          <img src="imag/danzas.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Danzas de la comunidad" loading="lazy">
+        </div>
+      </div>
+    </header>
+
+    <!-- Historia -->
+    <section id="historia" class="container py-5" data-aos="fade-right">
+      <h2 class="text-center mb-4">Nuestra Historia</h2>
+      <p class="lead text-center">
+        La Parroquia San Juan Bautista de Challabamba es un espacio de fe y encuentro comunitario que acompaña a las familias en su camino espiritual, promoviendo la comunión, participación y misión evangelizadora.
+      </p>
+    </section>
+
+    <!-- Actividades -->
+    <section id="actividades" class="bg-light py-5">
+      <div class="container" data-aos="fade-up">
+        <h2 class="text-center mb-4">Actividades Pastorales</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-3">
+            <i class="bi bi-book fs-1 text-primary" aria-hidden="true"></i>
+            <h5>Catequesis</h5>
+            <p>Formación en la fe para niños, jóvenes y adultos.</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <i class="bi bi-people fs-1 text-success" aria-hidden="true"></i>
+            <h5>Pastoral Juvenil</h5>
+            <p>Espacios de encuentro, reflexión y servicio de jóvenes.</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <i class="bi bi-heart fs-1 text-danger" aria-hidden="true"></i>
+            <h5>Pastoral Familiar</h5>
+            <p>Acompañamiento a matrimonios y familias.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios -->
+    <section id="horarios" class="container py-5" data-aos="zoom-in">
+      <h2 class="text-center mb-4">Horarios de Misa</h2>
+      <div class="table-responsive">
+        <table class="table table-bordered text-center align-middle">
+          <thead class="table-dark">
+            <tr><th scope="col">Día</th><th scope="col">Horario</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Lunes - Viernes</td><td>7:00 pm</td></tr>
+            <tr><td>Sábado</td><td>6:00 pm</td></tr>
+            <tr><td>Domingo</td><td>8:00 am y 10:00 am</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Eventos (dinámico con capa de servicio) -->
+    <section id="eventos" class="bg-light py-5">
+      <div class="container" data-aos="fade-up">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="mb-0">Noticias y Eventos</h2>
+          <div class="w-auto">
+            <input type="search" class="form-control" placeholder="Buscar evento..." v-model="consulta" aria-label="Buscar evento por título o descripción">
+          </div>
+        </div>
+
+        <div v-if="cargandoEventos" class="text-center text-muted py-4">
+          <div class="spinner-border" role="status" aria-hidden="true"></div>
+          <span class="ms-2">Cargando eventos...</span>
+        </div>
+
+        <div v-else class="row g-4">
+          <div v-for="e in eventosFiltrados" :key="e.id" class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img :src="e.imagen" class="card-img-top" :alt="e.titulo" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">{{ e.titulo }}</h5>
+                <p class="card-text">{{ e.descripcion }}</p>
+                <span class="badge text-bg-secondary mt-auto badge-date">
+                  <i class="bi bi-calendar-event" aria-hidden="true"></i>
+                  {{ new Date(e.fecha).toLocaleDateString('es-PE', { day:'2-digit', month:'short', year:'numeric' }) }}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div v-if="eventosFiltrados.length === 0" class="text-center text-muted py-4">
+            No se encontraron eventos para tu búsqueda.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto (usa capa de servicio contactService) -->
+    <section id="contacto" class="container py-5" data-aos="fade-up">
+      <h2 class="text-center mb-4">Contáctanos</h2>
+      <form id="formContacto" class="p-4 shadow rounded bg-white" @submit.prevent="enviarContacto" novalidate>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" v-model="contacto.nombre" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" v-model="contacto.email" required>
+        </div>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="3" v-model="contacto.mensaje" required></textarea>
+        </div>
+
+        <!-- Honeypot anti-spam (oculto para humanos) -->
+        <div class="honeypot">
+          <label>Deja este campo vacío</label>
+          <input type="text" v-model="contacto.hp" autocomplete="off">
+        </div>
+
+        <div class="d-grid gap-2">
+          <button type="submit" class="btn btn-success" :disabled="enviando">
+            <span v-if="!enviando">Enviar</span>
+            <span v-else>
+              <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+              Enviando...
+            </span>
+          </button>
+          <div class="form-status small">
+            <span class="text-success" v-if="enviado">¡Mensaje enviado! Gracias por escribirnos.</span>
+            <span class="text-danger" v-if="errorEnvio">{{ errorEnvio }}</span>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+      <p class="mb-1">&copy; 2025 Parroquia San Juan Bautista - Challabamba</p>
+      <p class="mb-2">
+        <i class="bi bi-geo-alt" aria-hidden="true"></i> Calle Pizarro s/n - Challabamba |
+        <i class="bi bi-telephone" aria-hidden="true"></i> +51 950808862
+      </p>
+      <div>
+        <a href="#" class="text-white me-3" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="text-white" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </footer>
+
+    <!-- Botón ir arriba -->
+    <button id="btnTop" class="btn btn-primary" aria-label="Volver arriba">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Scripts: primero AOS/Bootstrap, luego tu app -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
